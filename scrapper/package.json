@@ -1,0 +1,12 @@
+{
+  "name": "site-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "fast-glob": "^3.3.2",
+    "minimist": "^1.2.8"
+  }
+}
